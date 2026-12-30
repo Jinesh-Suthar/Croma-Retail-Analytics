@@ -1,4 +1,4 @@
-# Croma Product Inventory Analysis
+# Croma-Retail-Analytics
 
 ## About the Project
 
