@@ -29,11 +29,10 @@ Stock levels, inventory value, low-stock products, and product pricing.
 Customer retention, average order value, city-wise revenue, store performance, and payment preferences.
 ![image alt](https://github.com/Jinesh-Suthar/Croma-Retail-Analytics/blob/main/PowerBI/Customer-Dashboard.png)
 #### Tools & Technologies
-MySQL
-SQL
-Microsoft Power BI
-DAX
-Data Visualization
+MySQL,
+Microsoft Power BI,
+DAX,
+Data Visualization,
 Data Analysis
 
 ## Author
