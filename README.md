@@ -1,63 +1,34 @@
-# Croma-Retail-Analytics
+### Croma Retail Analytics | MySQL & Power BI
 
-## About the Project
+## Project Overview
 
-This project is based on Croma product inventory data.
+This project focuses on analysing Croma's retail business data using MySQL and Power BI to understand sales performance, inventory management, product trends, customer behaviour, and store performance.
 
-I used SQL to analyze product prices and manufacturer information and
-understand different pricing patterns in the inventory.
-
+## Project Objectives
+Analyse overall sales performance and revenue trends.
+Identify top-selling products and high-performing manufacturers.
+Monitor inventory levels and identify low-stock products.
+Understand customer purchasing behaviour and repeat customers.
+Analyse city-wise revenue and store performance.
+Create interactive dashboards to present business insights.
+## Key Work Performed
+Used MySQL to extract, filter, and analyse retail data.
+Applied SQL concepts such as JOINs, GROUP BY, subqueries, CTEs, and window functions.
+Created 3 interactive Power BI dashboards.
+Developed KPIs to track revenue, orders, units sold, estimated profit, inventory value, and repeat customer rate.
+Used charts, tables, and slicers to make data easier to understand.
+Analysed sales trends, product performance, manufacturer contributions, and customer behaviour.
+## Power BI Dashboards
+# Sales Performance Dashboard – Revenue, orders, units sold, profit, monthly trends, and top products.
+# Inventory & Product Analysis Dashboard – Stock levels, inventory value, low-stock products, and product pricing.
+# Customer & Store Analysis Dashboard – Customer retention, average order value, city-wise revenue, store performance, and payment preferences.
 ## Tools & Technologies
-
-- SQL
-- DBeaver
-
-## Dataset
-
-The project contains two tables:
-
-- `product_inventory`
-- `manufacturers`
-
-The dataset includes information about products, prices, and manufacturers.
-
-## Analysis
-
-In this project, I analyzed:
-
-- Product-wise prices
-- Average product prices
-- Total product costs
-- Price ranges
-- Cheapest products
-- Most expensive products
-- Manufacturer-wise average prices
-- Product and manufacturer information
-- Discount prices
-
-## SQL Concepts Used
-
-- SELECT
-- WHERE
-- LIKE
-- BETWEEN
-- JOIN
-- GROUP BY
-- HAVING
-- ORDER BY
-- Aggregate Functions
-- Subqueries
-- INSERT
-- UPDATE
-
-## What I Learned
-
-- How to analyze data using SQL
-- How to combine tables using JOIN
-- How to use aggregate functions
-- How to use GROUP BY and HAVING
-- How to use subqueries
-- How to analyze product and manufacturer data
+MySQL
+SQL
+Microsoft Power BI
+DAX
+Data Visualization
+Data Analysis
 
 ## Author
 
