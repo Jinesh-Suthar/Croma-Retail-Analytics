@@ -1,0 +1,101 @@
+product_code,product_name,Product_Price,manufacturer_code,category_id,purchase_cost,stock_quantity,reorder_level,discount_percentage,launch_date,product_status
+1,1 TB Hard Disk Drive,2500,1,1,1875.0,112,21,0,2025-03-26,Active
+2,Printer,6500,3,2,4875.0,189,23,10,2024-10-20,Active
+3,64 GB Pen Drive,700,6,4,525.0,102,15,5,2024-06-30,Active
+4,6 GB Graphic Card,12800,5,5,9600.0,24,26,20,2025-12-08,Active
+5,22 Inches Monitor,10600,2,3,7950.0,116,22,15,2023-01-17,Active
+6,512 GB Solid State Drive,4200,1,1,3150.0,81,25,5,2023-06-07,Active
+7,Mouse,400,6,4,300.0,198,33,15,2024-04-21,Active
+8,450 Watt Power Supply Unit,3600,4,4,2700.0,30,31,10,2025-12-05,Active
+9,Printer Cartridge,2500,3,2,1875.0,112,22,10,2024-06-01,Active
+10,Membrane Keyboard,900,4,4,675.0,131,17,0,2023-04-09,Active
+11,Bluetooth Speakers,2000,10,7,1500.0,84,17,20,2025-11-26,Active
+12,42 Inches Television,24600,2,3,18450.0,97,15,15,2023-10-07,Active
+13,CPU Cabinet,1900,6,4,1425.0,126,19,5,2024-05-11,Active
+14,Laptop Adjustable Stand,1250,7,8,937.5,109,24,10,2023-10-29,Active
+15,8 GB RAM,2600,4,4,1950.0,113,21,0,2023-06-30,Active
+16,Motherboard,6500,8,4,4875.0,161,23,0,2024-08-29,Active
+17,Ergonomic Chair,9700,6,4,7275.0,140,21,15,2024-11-30,Active
+18,Monitor Arm Stand,2600,7,8,1950.0,159,23,10,2025-09-19,Active
+19,Wifi Adapter,300,9,9,225.0,62,22,20,2023-07-10,Active
+20,HD Webcam,1000,8,4,750.0,11,26,10,2023-09-10,Active
+21,Wired Speakers,1000,10,7,750.0,97,16,15,2025-09-07,Active
+22,Gaming Mouse,1800,6,4,1350.0,167,15,15,2025-07-16,Active
+23,Wireless Keyboard,2200,4,4,1650.0,47,30,10,2023-05-08,Active
+24,2 TB External Hard Drive,5200,1,1,3900.0,139,19,15,2023-01-18,Active
+25,16 GB RAM,4800,4,4,3600.0,197,17,10,2024-07-19,Active
+26,1 TB SSD,7500,1,1,5625.0,30,26,5,2024-07-23,Active
+27,27 Inches Monitor,18500,2,3,13875.0,170,22,10,2024-11-16,Active
+28,Laser Printer,12500,3,2,9375.0,67,17,10,2024-09-17,Active
+29,Inkjet Printer,4500,3,2,3375.0,31,15,15,2025-05-03,Active
+30,550 Watt Power Supply,4800,4,4,3600.0,98,17,15,2025-08-19,Active
+31,8 GB Graphic Card,22500,5,5,16875.0,58,19,0,2023-06-04,Active
+32,Gaming Graphic Card,38500,5,5,28875.0,68,29,0,2024-05-04,Active
+33,Wireless Mouse,1100,6,4,825.0,179,28,5,2025-02-23,Active
+34,Laptop Cooling Pad,1600,7,8,1200.0,197,17,0,2023-09-03,Active
+35,Dual Monitor Stand,3500,7,8,2625.0,24,15,10,2025-11-28,Active
+36,Gaming Chair,14500,6,4,10875.0,199,19,15,2025-01-28,Active
+37,USB WiFi Adapter,800,9,9,600.0,199,28,0,2024-06-21,Active
+38,Dual Band WiFi Router,2800,9,9,2100.0,184,21,0,2025-07-09,Active
+39,Bluetooth Headphones,3200,10,7,2400.0,199,23,5,2024-02-12,Active
+40,Home Theatre Speakers,8500,10,7,6375.0,60,29,5,2024-06-08,Active
+41,55 Inches Smart Television,42000,2,3,31500.0,117,29,10,2025-04-07,Active
+42,32 Inches LED Television,14500,2,3,10875.0,64,24,15,2025-06-21,Active
+43,1080p Webcam,2800,8,4,2100.0,73,27,5,2023-02-05,Active
+44,4K Webcam,6500,8,4,4875.0,140,33,0,2024-11-15,Active
+45,Mechanical Gaming Keyboard,4500,4,4,3375.0,60,21,15,2023-01-20,Active
+46,2 TB SSD,13500,1,1,10125.0,144,31,15,2023-11-17,Active
+47,Motherboard Gaming Edition,15500,8,4,11625.0,30,34,0,2024-05-26,Active
+48,12 GB Graphic Card,32000,5,5,24000.0,82,18,5,2024-02-04,Active
+49,USB Bluetooth Adapter,500,9,9,375.0,176,19,0,2024-10-15,Active
+50,Portable Bluetooth Speaker,1800,10,7,1350.0,27,21,15,2025-08-29,Active
+51,4 TB External Hard Drive,9500,1,1,7125.0,141,27,20,2024-04-15,Active
+52,500 GB SSD,3500,1,1,2625.0,98,29,20,2025-04-13,Active
+53,32 GB RAM,9200,4,4,6900.0,69,25,10,2024-12-27,Active
+54,64 GB RAM,18500,4,4,13875.0,23,18,0,2025-05-03,Active
+55,24 Inches Gaming Monitor,12500,2,3,9375.0,18,27,0,2023-02-20,Active
+56,34 Inches Curved Monitor,32000,2,3,24000.0,99,21,10,2024-07-28,Active
+57,Wireless Laser Printer,15500,3,2,11625.0,62,33,10,2023-05-30,Active
+58,All In One Printer,18500,3,2,13875.0,139,16,10,2023-11-10,Active
+59,650 Watt Power Supply,6500,4,4,4875.0,93,24,15,2024-07-23,Active
+60,750 Watt Power Supply,8500,4,4,6375.0,101,27,0,2023-11-01,Active
+61,4 GB Graphic Card,14500,5,5,10875.0,120,20,15,2024-11-12,Active
+62,16 GB Graphic Card,52000,5,5,39000.0,197,26,10,2025-04-17,Active
+63,RGB Gaming Mouse,2500,6,4,1875.0,181,26,0,2025-12-13,Active
+64,Ergonomic Wireless Mouse,3200,6,4,2400.0,17,34,15,2025-09-29,Active
+65,Laptop Stand With Cooling Fan,2800,7,8,2100.0,184,25,15,2024-03-19,Active
+66,Adjustable Monitor Stand,2200,7,8,1650.0,44,21,10,2024-09-04,Active
+67,Premium Gaming Chair,22000,6,4,16500.0,90,15,0,2025-09-19,Active
+68,USB WiFi Receiver,650,9,9,487.5,173,15,10,2023-09-21,Active
+69,WiFi 6 Router,6500,9,9,4875.0,59,34,0,2025-12-12,Active
+70,Wireless Bluetooth Headset,4500,10,7,3375.0,113,27,20,2025-09-30,Active
+71,5.1 Channel Home Theatre,12500,10,7,9375.0,141,23,5,2023-01-05,Active
+72,65 Inches Smart Television,65000,2,3,48750.0,11,17,5,2025-02-12,Active
+73,43 Inches Android Television,28500,2,3,21375.0,143,21,5,2025-05-26,Active
+74,HD USB Webcam,1800,8,4,1350.0,63,20,10,2025-09-18,Active
+75,Streaming Webcam,5200,8,4,3900.0,115,22,20,2025-06-02,Active
+76,RGB Mechanical Keyboard,5800,4,4,4350.0,13,23,0,2023-02-16,Active
+77,Portable SSD 1 TB,10500,1,1,7875.0,63,19,15,2025-05-16,Active
+78,Portable SSD 2 TB,18500,1,1,13875.0,155,15,0,2025-04-02,Active
+79,Gaming Motherboard,22500,8,4,16875.0,53,33,15,2025-07-24,Active
+80,Intel Compatible Motherboard,12500,8,4,9375.0,171,24,0,2024-10-17,Active
+81,Wireless Presenter,1200,9,9,900.0,199,26,20,2023-09-26,Active
+82,USB Type C Hub,1800,9,9,1350.0,23,29,15,2024-01-05,Active
+83,Bluetooth Soundbar,7500,10,7,5625.0,104,23,10,2024-09-27,Active
+84,Smart Speaker,4200,10,7,3150.0,57,34,0,2024-10-18,Active
+85,32 Inches Curved Monitor,24500,2,3,18375.0,24,31,0,2023-04-30,Active
+86,Laser Printer Scanner,16500,3,2,12375.0,199,31,15,2025-04-10,Active
+87,Wireless Inkjet Printer,7200,3,2,5400.0,49,34,10,2025-12-17,Active
+88,Gaming Power Supply 850W,11500,4,4,8625.0,91,26,10,2025-01-10,Active
+89,RTX Graphics Card,58000,5,5,43500.0,120,21,20,2023-04-27,Active
+90,Professional Graphics Card,72000,5,5,54000.0,62,16,10,2025-03-01,Active
+91,USB Gaming Mouse Pad,900,6,4,675.0,33,17,10,2025-10-09,Active
+92,Wireless Gaming Controller,2800,6,4,2100.0,163,31,10,2025-12-17,Active
+93,Laptop Desk Stand,1900,7,8,1425.0,197,19,5,2024-09-25,Active
+94,Dual Arm Monitor Mount,5800,7,8,4350.0,133,31,20,2024-05-27,Active
+95,Mesh Office Chair,12500,6,4,9375.0,50,31,0,2025-03-12,Active
+96,WiFi Range Extender,2100,9,9,1575.0,166,31,15,2024-07-13,Active
+97,Tri Band WiFi Router,9500,9,9,7125.0,24,16,0,2024-05-02,Active
+98,Premium Bluetooth Speaker,6500,10,7,4875.0,54,16,20,2025-06-15,Active
+99,Wireless Soundbar System,15500,10,7,11625.0,74,19,15,2024-12-04,Active
+100,Ultra HD Smart Television,85000,2,3,63750.0,98,15,20,2024-08-03,Active
