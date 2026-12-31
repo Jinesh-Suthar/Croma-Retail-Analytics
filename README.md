@@ -19,10 +19,13 @@ Developed KPIs to track revenue, orders, units sold, estimated profit, inventory
 Used charts, tables, and slicers to make data easier to understand.
 Analysed sales trends, product performance, manufacturer contributions, and customer behaviour.
 ### Power BI Dashboards
-# Sales Performance Dashboard – Revenue, orders, units sold, profit, monthly trends, and top products.
-# Inventory & Product Analysis Dashboard – Stock levels, inventory value, low-stock products, and product pricing.
-# Customer & Store Analysis Dashboard – Customer retention, average order value, city-wise revenue, store performance, and payment preferences.
-## Tools & Technologies
+#### Sales Performance Dashboard 
+Revenue, orders, units sold, profit, monthly trends, and top products.
+#### Inventory & Product Analysis Dashboard 
+Stock levels, inventory value, low-stock products, and product pricing.
+#### Customer & Store Analysis Dashboard 
+Customer retention, average order value, city-wise revenue, store performance, and payment preferences.
+#### Tools & Technologies
 MySQL
 SQL
 Microsoft Power BI
